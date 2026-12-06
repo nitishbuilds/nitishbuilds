@@ -4,6 +4,8 @@
 
 BCA (Hons.) Data Science | Final Semester | 7+ CGPA
 
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="2bea927c-03fc-4beb-9931-f088670198c2" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
 Data Science student with hands-on experience in data analytics, SQL, Python scripting, REST APIs and machine learning. Currently focused on building real-world data engineering projects.
 
 **Technical Skills**
