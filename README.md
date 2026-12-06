@@ -1,3 +1,4 @@
+
 **Nitish Kumar Kushwaha**
 
 **Data Engineering and Data Analytics**
@@ -5,7 +6,8 @@
 BCA (Hons.) Data Science | Final Semester | 7+ CGPA
 
 <a href="https://www.credly.com/badges/2bea927c-03fc-4beb-9931-f088670198c2">
-  <img src="IMAGE_URL" width="130"
+  <img src="https://github.com/user-attachments/assets/a96ac693-b166-42a1-9dc7-c50ad42e38f3"
+       width="132"
        alt="IBM Introduction to Data Science Specialization"/>
 </a>
 
