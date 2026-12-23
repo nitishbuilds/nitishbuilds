@@ -16,6 +16,11 @@ BCA (Hons.) Data Science | Final Semester | 7+ CGPA
 </a>
 
 
+
+
+
+   
+
 <a href="https://www.credly.com/badges/2bea927c-03fc-4beb-9931-f088670198c2">
   <img src="https://github.com/user-attachments/assets/a96ac693-b166-42a1-9dc7-c50ad42e38f3"
        width="132"
