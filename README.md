@@ -28,7 +28,7 @@ Data Science student with hands-on experience in data analytics, SQL, Python scr
 | Data Manipulation | NumPy, Pandas |
 | Data Analytics | Excel, Power BI, KNIME |
 | Visualization | Matplotlib, Seaborn |
-| Cloud | AWS ( begineer) |
+| Cloud | AWS ( beginner) |
 | Development | Linux, Git, GitHub |
 
 
