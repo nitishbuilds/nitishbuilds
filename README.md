@@ -48,13 +48,23 @@ Worked on data preprocessing, multiple ML algorithms, model development and eval
 
 **About Me**
 
-Choosing Data Science was a conscious decision. After spending several semesters working with data analytics and machine learning, I developed a serious interest in Data Engineering during my second year.
+Choosing Data Science was a conscious decision. After spending several semesters working with data analytics and machine learning, I developed a genuine interest in understanding how data can solve real-world business problems.
 
-I became curious about data pipelines, ETL, ELT, big data and how Python and SQL work together. I chose AWS over Azure and GCP because of its widespread industry adoption.
+I became curious about finding patterns in messy datasets, understanding business performance and turning raw data into meaningful insights that support better decision-making.
 
-Lately, I have been learning aggressively, exploring Airflow, dbt and Kafka, building projects and solving SQL problems on LeetCode simply because I enjoy it.
+Over time, I have gained hands-on experience with SQL, Python, Excel, Power BI and Tableau, working on projects involving data cleaning, exploratory data analysis, data visualization and business intelligence.
 
-Currently building CyberExposure to demonstrate what I have actually learned. I will soon be exploring internship opportunities in Data Engineering and Data Analytics.
+Lately, I have been focusing on building projects that go beyond traditional dashboards, exploring real-world business problems and solving SQL problems on LeetCode simply because I enjoy it.
+
+Currently, I am in the final year of my BCA (Hons.) in Data Science and actively exploring internship and entry-level opportunities in Data Analytics and Business Intelligence.
+
+**Beyond Technology**
+
+I love lifting heavy weights, going to the gym, maintaining my diet and learning about nutrition. Life is not entirely about data and coding, and I enjoy taking proper breaks too.
+
+Some days, debugging SQL queries is more exhausting than deadlifting.
+
+Learn, analyse, build, lift, eat, rest and repeat.
 
 **Beyond Technology**
 
