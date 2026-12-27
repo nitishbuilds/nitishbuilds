@@ -17,7 +17,7 @@ BCA (Hons.) Data Science | Final Semester | 7+ CGPA
        alt="IBM Introduction to Data Science Specialization"/>
 </a>
 
-Data Science student with hands-on experience in data analytics, SQL, Python scripting, REST APIs and machine learning. Currently focused on building real-world data engineering projects.
+Data Science student with hands-on experience in data analytics, SQL, Python scripting, REST APIs and machine learning. Currently focused on building real-world projects.
 
 **Technical Skills**
 
